@@ -2,7 +2,6 @@
 using System.Collections.Generic;
 using System.Linq;
 
-
 // PATIENT CLASS
 public class Patient
 {
